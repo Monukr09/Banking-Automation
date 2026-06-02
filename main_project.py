@@ -616,7 +616,7 @@ logo_lbl.place(relx=0,rely=0)
 
 
 
-footer_lbl=Label(root,text='Monu Kumar\n 📱:9572895119',font=('arial',20,'bold'),
+footer_lbl=Label(root,text='Powered by Monu\n 📱:9572895119',font=('arial',20,'bold'),
                 bg='powder blue')
 footer_lbl.pack(side='bottom',pady=10)
 main_screen()
